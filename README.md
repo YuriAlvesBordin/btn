@@ -2,7 +2,7 @@
 
 Portable, HAL-agnostic button debounce library in C.
 
-Detects **short click**, **double click**, **long press** and **hold-repeat** events with configurable timing. The core has zero hardware dependencies — bring your own read callback.
+Detects **short click**, **double click**, **long press** and **hold-repeat** events with configurable timing. The core has zero hardware dependencies - bring your own read callback.
 
 ## Directory structure
 
@@ -71,8 +71,8 @@ Pass a custom `btn_config_t` to `btn_init` (or `NULL` for defaults):
 
 ## Porting to other platforms
 
-1. Implement `btn_read_fn` — return `true` when the pin is HIGH.
-2. Implement `btn_event_fn` — receive events for a given button ID.
+1. Implement `btn_read_fn` - return `true` when the pin is HIGH.
+2. Implement `btn_event_fn` - receive events for a given button ID.
 3. Call `btn_process()` periodically with the current millisecond tick.
 
 No dynamic allocation, no RTOS dependency, no global state.
